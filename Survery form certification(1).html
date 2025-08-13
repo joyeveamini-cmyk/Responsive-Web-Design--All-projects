@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="styles.css"></link>
+    <style>
+       body{
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  background-color: #1b1b32;
+  color: #f5f6f7;
+  font-family: Tahoma;
+  font-size: 16px;
+}
+
+h1, p {
+  margin: 1em auto;
+  text-align: center;
+}
+
+form {
+  width: 60vw;
+  max-width: 500px;
+  min-width: 300px;
+  margin: 0 auto;
+  padding-bottom: 2em;
+}
+
+fieldset {
+  border: none;
+  padding: 2rem 0;
+  border-bottom: 3px solid #3b3b4f;
+}
+
+fieldset:last-of-type {
+  border-bottom: none;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+input,
+textarea,
+select {
+  margin: 10px 0 0 0;
+  width: 100%;
+  min-height: 2em;
+}
+
+input, textarea {
+  background-color: #0a0a23;
+  border: 1px solid #0a0a23;
+  color: #ffffff;
+}
+
+.inline {
+  width: unset;
+  margin: 0 0.5em 0 0;
+  vertical-align: middle;
+}
+
+input[type="submit"] {
+  display: block;
+  width: 60%;
+  margin: 1em auto;
+  height: 2em;
+  font-size: 1.1rem;
+  background-color: #3b3b4f;
+  border-color: white;
+  min-width: 300px;
+}
+
+input[type="file"] {
+  padding: 1px 2px;
+}
+
+.checkbox-label{display: flex;text-align: middle;gap: 8px}
+. submit{margin-top: 20px;}
+
+#dropdown {height:40px}
+textarea {min-height:150px;}
+
+input[type="checkbox"] {width:18px;height:18px;align-items: centre;}
+
+.label-text{color: #333;}
+
+.comments-section{margin-top:30px;}
+</style>
+  </head>
+<body>
+  <h1 id="title">Employee feedback</h1>
+  <p id="description">Please fill out this form with the necessary information<p/>
+<form id="survey-form">
+  <fieldset>
+    <label id="name-label">Enter Your Name: <input id="name" type="text" name="name" required placeholder="Enter Your Name"/></label>
+    <label id="last-name-label">Enter Your Last Name: <input id="last-name" type="text" required/></label>
+    <label id="email-label">Enter Your Email: <input id="email" type="email" required placeholder="Enter Your Email"/></label>
+    <label id="depa-label">Department: <input id="department" type="text" name="department"></label>
+    <label id="role">Role: <input id="role" type="text"></label>
+    <label id="number-label">Employee number: <input id="number" type="number" name ="employee-number" min="3" max="3" placeholder="Enter Your Employee Number"></label>
+    <label id="date">Date: <input id="date" type="text"></label>
+</fieldset>
+<fieldset>
+<label><input type="radio" name="product adaptability" value="very well" class="inline">Very well</label>
+<label><input type="radio" name="product adaptability" value="not well" class="inline">Not well</label>
+<label><input type="radio" name ="product adaptability" value="somewhat well" class="inline">Somewhat well</label>
+<label><input type="radio" name="product adaptability" value="neutral" class="inline">Neutral</label>
+<legend> Accessing employee's adaptability to the product</legend>
+Level of Adaptability
+<select id ="dropdown" name="rating">
+<option >select one</option>
+<option value="">Very Adaptable-Very quick to adjust</option>
+<option value="1">Adaptable-Quicker to adjust</option>
+<option value="2"> Somewhat Adaptable-Need more time and support</option>
+<option value="3">Struggling-Need significant support</option>
+<option value="4">Not Adaptable-Still adjusting and need additional help</option>
+</select>
+</fieldset>
+<fieldset>
+Significance of Feedback<section>
+<label><input type="checkbox" name="feedback" value="Identify loopholes">Identify loopholes</label>
+<label><input type="checkbox" name="feedback" value="Minimize resources">Minimize resources</label>
+<label><input type="checkbox" name="feedback" value="Growth Opportunities">Growth Opportunities</label></section>
+
+Comments or Suggestions
+<textarea>Comment here</textarea>
+<input id="submit" type="submit"></input>
+
+</fieldset>
+</form>
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
